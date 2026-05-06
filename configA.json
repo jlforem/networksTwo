@@ -1,0 +1,8 @@
+{
+  "name": "A",
+  "port": 5000,
+  "neighbors": {
+    "B": {"cost": 1, "port": 5001},
+    "C": {"cost": 3, "port": 5002}
+  }
+}
